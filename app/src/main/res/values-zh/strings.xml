@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Toast 提示 -->
+    <string name="toast_pull_down_again">请从屏幕顶部再下拉一次</string>
+    <string name="toast_badge_video_too_large">请先在电脑压缩：H.264 MP4、240×204、15–24 帧/秒</string>
+    <string name="toast_badge_file_unsupported">无法使用此文件，请检查格式或大小</string>
+    <string name="toast_media_loading">正在加载媒体…</string>
+    <string name="toast_no_file_picker">系统没有可用的文件选择器</string>
+    <string name="toast_feature_unavailable">此设备未提供该功能</string>
+
+    <!-- 桌面 -->
+    <string name="launcher_settings_title">桌面设置</string>
+    <string name="apps_title">应用</string>
+    <string name="apps_empty">没有应用</string>
+    <string name="apps_loading">正在加载应用…</string>
+    <string name="screen_shape_square">方屏</string>
+    <string name="screen_shape_round">圆屏</string>
+    <string name="screen_layout_title">屏幕布局</string>
+
+    <!-- 应用操作 -->
+    <string name="app_action_pin">置顶</string>
+    <string name="app_action_unpin">取消置顶</string>
+    <string name="app_action_uninstall">卸载</string>
+
+    <!-- 表盘 -->
+    <string name="face_new">新建表盘</string>
+    <string name="face_default">默认</string>
+    <string name="face_electronic_badge">电子徽章</string>
+    <string name="face_choose_media">选择图片或视频</string>
+    <string name="face_media_hint">支持JPG/GIF/裁切后的MP4</string>
+    <string name="face_delete">删除表盘</string>
+    <string name="face_change_media">更换表盘</string>
+    <string name="face_delete_title">删除这个表盘？</string>
+    <string name="face_position_description">表盘 %1$d / %2$d</string>
+
+    <!-- 内置表盘 -->
+    <string name="face_style_column">竖排</string>
+    <string name="face_style_banner">横幅</string>
+    <string name="face_style_split">分栏</string>
+    <string name="face_style_mono">等宽</string>
+    <string name="face_style_analog">指针</string>
+    <string name="face_style_shapes">图形</string>
+
+    <!-- 电池和充电 -->
+    <string name="battery_charging">正在充电</string>
+    <string name="battery_not_charging">未在充电</string>
+    <string name="battery_fully_charged">已充满</string>
+
+    <!-- 导入徽章 -->
+    <string name="badge_import_title">导入徽章媒体</string>
+    <string name="badge_import_importing">正在导入媒体</string>
+    <string name="badge_import_reading">正在读取文件…</string>
+    <string name="badge_import_checking">正在检查媒体…</string>
+
+    <!-- 通用操作 -->
+    <string name="action_back">返回</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">删除</string>
+
+    <!-- 倒计时 -->
+    <string name="timer_minutes">%1$d分钟</string>
+    <string name="timer_row_minutes">%1$d 分钟</string>
+    <string name="timer_row_start">开始</string>
+    <string name="timer_min_minutes">分</string>
+    <string name="timer_custom">自定义倒计时</string>
+    <string name="timer_finished">倒计时结束</string>
+    <string name="timer_paused">已暂停</string>
+    <string name="timer_countdown">倒计时</string>
+    <string name="timer_resume">继续</string>
+    <string name="timer_pause">暂停</string>
+    <string name="timer_done">完成</string>
+    <string name="timer_no_clock_app">当前时钟不支持打开倒计时</string>
+
+    <!-- 日历 -->
+    <string name="calendar_previous_month">上个月</string>
+    <string name="calendar_next_month">下个月</string>
+    <string name="calendar_back_to_today">回到今天</string>
+    <string name="calendar_no_events">没有日程</string>
+    <string name="calendar_untitled">（无标题）</string>
+    <string name="calendar_today">今天，%1$s</string>
+    <string name="calendar_all_day">全天</string>
+    <string name="calendar_open_in_app">在日历中打开</string>
+    <string name="calendar_no_app">没有日历应用</string>
+    <string name="calendar_allow_access">允许访问日历</string>
+    <string name="calendar_reschedule">改期</string>
+    <string name="calendar_delete_title">删除这个日程？</string>
+    <string name="calendar_shift_15">+ 15 分钟</string>
+    <string name="calendar_shift_30">+ 30 分钟</string>
+    <string name="calendar_shift_hour">+ 1 小时</string>
+    <string name="calendar_shift_day">+ 1 天</string>
+    <string name="calendar_set_time">选择时间…</string>
+    <string name="calendar_moved">日程已改期</string>
+    <string name="calendar_deleted">日程已删除</string>
+    <string name="calendar_change_failed">无法修改这个日程</string>
+    <string name="calendar_new_event">新日程</string>
+    <string name="calendar_new_title">标题</string>
+    <string name="calendar_save">保存</string>
+    <string name="calendar_added">日程已添加</string>
+    <string name="calendar_local_name">手表日历</string>
+    <string name="calendar_colour">颜色</string>
+    <string name="calendar_colour_changed">颜色已更改</string>
+    <string name="calendar_no_writable_calendar">没有可写入的日历</string>
+    <string name="credit_note">原作者 KoCleo\nbilibili.com/video/BV1d3CizXEKS</string>
+</resources>

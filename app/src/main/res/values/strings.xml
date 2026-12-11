@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ko Wear</string>
+
+    <!-- Toasts -->
+    <string name="toast_pull_down_again">Pull down from the top again</string>
+    <string name="toast_badge_video_too_large">Compress on a PC first: H.264 MP4, 240×204, 15–24 fps</string>
+    <string name="toast_badge_file_unsupported">Cannot use this file (format or size)</string>
+    <string name="toast_media_loading">Loading media…</string>
+    <string name="toast_no_file_picker">No file picker available</string>
+    <string name="toast_feature_unavailable">Not available on this device</string>
+
+    <!-- Launcher -->
+    <string name="launcher_settings_title">Launcher settings</string>
+    <string name="apps_title">Apps</string>
+    <string name="apps_empty">No apps</string>
+    <string name="apps_loading">Loading apps…</string>
+    <string name="screen_shape_square">Square</string>
+    <string name="screen_shape_round">Round</string>
+    <string name="screen_layout_title">Screen layout</string>
+
+    <!-- App actions -->
+    <string name="app_action_pin">Pin</string>
+    <string name="app_action_unpin">Unpin</string>
+    <string name="app_action_uninstall">Uninstall</string>
+
+    <!-- Watch face -->
+    <string name="face_new">New watch face</string>
+    <string name="face_default">Default</string>
+    <string name="face_electronic_badge">Electronic badge</string>
+    <string name="face_choose_media">Choose image or video</string>
+    <string name="face_media_hint">Supports JPG/GIF/cropped MP4</string>
+    <string name="face_delete">Delete watch face</string>
+    <string name="face_change_media">Change badge media</string>
+    <string name="face_delete_title">Delete this watch face?</string>
+    <string name="face_position_description">Watch face %1$d / %2$d</string>
+
+    <!-- Built-in watch faces -->
+    <string name="face_style_column">Column</string>
+    <string name="face_style_banner">Banner</string>
+    <string name="face_style_split">Split</string>
+    <string name="face_style_mono">Mono</string>
+    <string name="face_style_analog">Analog</string>
+    <string name="face_style_shapes">Shapes</string>
+
+    <!-- Battery and charging -->
+    <string name="battery_charging">Charging</string>
+    <string name="battery_not_charging">Not charging</string>
+    <string name="battery_fully_charged">Fully charged</string>
+
+    <!-- Badge import -->
+    <string name="badge_import_title">Import badge media</string>
+    <string name="badge_import_importing">Importing media</string>
+    <string name="badge_import_reading">Reading file…</string>
+    <string name="badge_import_checking">Checking media…</string>
+
+    <!-- Shared actions -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Timer -->
+    <string name="timer_minutes">%1$d minutes</string>
+    <string name="timer_row_minutes">%1$d min</string>
+    <string name="timer_row_start">Start</string>
+    <string name="timer_min_minutes">min</string>
+    <string name="timer_custom">Custom timer</string>
+    <string name="timer_finished">Timer finished</string>
+    <string name="timer_paused">Paused</string>
+    <string name="timer_countdown">Countdown</string>
+    <string name="timer_resume">Resume</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_done">Done</string>
+    <string name="timer_no_clock_app">No compatible clock app</string>
+
+    <!-- Calendar -->
+    <string name="calendar_previous_month">Previous month</string>
+    <string name="calendar_next_month">Next month</string>
+    <string name="calendar_back_to_today">Back to today</string>
+    <string name="calendar_no_events">No events</string>
+    <string name="calendar_untitled">(No title)</string>
+    <string name="calendar_today">Today, %1$s</string>
+    <string name="calendar_all_day">All day</string>
+    <string name="calendar_open_in_app">Open in calendar</string>
+    <string name="calendar_no_app">No calendar app</string>
+    <string name="calendar_allow_access">Allow calendar access</string>
+    <string name="calendar_reschedule">Reschedule</string>
+    <string name="calendar_delete_title">Delete this event?</string>
+    <string name="calendar_shift_15">+ 15 minutes</string>
+    <string name="calendar_shift_30">+ 30 minutes</string>
+    <string name="calendar_shift_hour">+ 1 hour</string>
+    <string name="calendar_shift_day">+ 1 day</string>
+    <string name="calendar_set_time">Set time…</string>
+    <string name="calendar_moved">Event moved</string>
+    <string name="calendar_deleted">Event deleted</string>
+    <string name="calendar_change_failed">Cannot change this event</string>
+    <string name="calendar_new_event">New event</string>
+    <string name="calendar_new_title">Title</string>
+    <string name="calendar_save">Save</string>
+    <string name="calendar_added">Event added</string>
+    <string name="calendar_local_name">Watch calendar</string>
+    <string name="calendar_colour">Colour</string>
+    <string name="calendar_colour_changed">Colour changed</string>
+    <string name="calendar_no_writable_calendar">No calendar for new events</string>
+    <string name="credit_note">Original app by KoCleo\nbilibili.com/video/BV1d3CizXEKS</string>
+</resources>

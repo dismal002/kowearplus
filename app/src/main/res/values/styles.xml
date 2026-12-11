@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Animation.SquareWear.AppActions" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/app_actions_enter</item>
+        <item name="android:windowExitAnimation">@anim/app_actions_exit</item>
+    </style>
+    <style name="Theme.SquareWear" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:colorAccent">#a8c7fa</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.SquareWear.FullScreenPicker" parent="@style/Theme.SquareWear">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+</resources>

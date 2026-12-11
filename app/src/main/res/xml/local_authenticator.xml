@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<account-authenticator xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accountType="com.dismal.kowearplus.local"
+    android:icon="@mipmap/squarewear_launcher"
+    android:smallIcon="@mipmap/squarewear_launcher"
+    android:label="@string/app_name" />
